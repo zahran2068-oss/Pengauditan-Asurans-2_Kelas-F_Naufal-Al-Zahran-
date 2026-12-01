@@ -1,0 +1,177 @@
+<svg xmlns="[suspicious link removed]" viewBox="0 0 960 620" width="100%" height="100%" style="background:#0c1017; font-family:'JetBrains Mono', 'SF Pro Text', monospace;">
+  <defs>
+    <!-- Gradasi Pencahayaan 4-Tone -->
+    <linearGradient id="basePlate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b2230" />
+      <stop offset="100%" stop-color="#0f141f" />
+    </linearGradient>
+    <linearGradient id="metalTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#cbd5e1" />
+      <stop offset="50%" stop-color="#94a3b8" />
+      <stop offset="100%" stop-color="#64748b" />
+    </linearGradient>
+    <linearGradient id="metalSide" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#475569" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="brassKnurl" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706" />
+      <stop offset="50%" stop-color="#fde68a" />
+      <stop offset="100%" stop-color="#b45309" />
+    </linearGradient>
+    <linearGradient id="dangerZone" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#b91c1c" stop-opacity="0.9" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Papan Kartu Standar Engineering Frame (Card Plate) -->
+  <rect x="18" y="18" width="924" height="584" rx="6" fill="#111622" stroke="#253045" stroke-width="1.5" />
+  <rect x="24" y="24" width="912" height="572" rx="4" fill="none" stroke="#1a2334" stroke-width="1" />
+
+  <!-- Label Header & Status Monitor Telemetri -->
+  <text x="42" y="52" fill="#38bdf8" font-size="13" font-weight="700" letter-spacing="1.5">FIG 01. ARENS-GEP DUAL-GANTRY COMPARATOR RIG</text>
+  <text x="900" y="52" fill="#64748b" font-size="11" text-anchor="end">SPEC: SPAP-SA-320 / ARENS-CH14-REV2</text>
+  <line x1="42" y1="64" x2="918" y2="64" stroke="#253045" stroke-width="1" />
+
+  <!-- === STRUKTUR BASEPLATE & MEKANISME ISOMETRIK === -->
+  <g transform="translate(480, 260)">
+    <!-- 4 Kaki Peredam Karet (Rubber Leveling Feet) -->
+    <!-- Kaki Belakang-Kiri -->
+    <ellipse cx="-280" cy="50" rx="20" ry="10" fill="#090d14" />
+    <path d="M-300,50 L-300,64 A20,10 0 0,0 -260,64 L-260,50 Z" fill="#1e2533" />
+    <!-- Kaki Belakang-Kanan -->
+    <ellipse cx="280" cy="50" rx="20" ry="10" fill="#090d14" />
+    <path d="M260,50 L260,64 A20,10 0 0,0 300,64 L300,50 Z" fill="#1e2533" />
+    <!-- Kaki Depan-Kiri -->
+    <ellipse cx="-160" cy="180" rx="22" ry="11" fill="#090d14" />
+    <path d="M-182,180 L-182,196 A22,11 0 0,0 -138,196 L-138,180 Z" fill="#1e2533" />
+    <!-- Kaki Depan-Kanan -->
+    <ellipse cx="160" cy="180" rx="22" ry="11" fill="#090d14" />
+    <path d="M138,180 L138,196 A22,11 0 0,0 182,196 L182,180 Z" fill="#1e2533" />
+
+    <!-- Meja Utama Granit (Cast-Iron Bedplate) - Proyeksi Isometrik -->
+    <!-- Sisi Bawah Granit -->
+    <path d="M-320,-20 L0,-160 L320,-20 L0,120 Z" fill="#161e2c" stroke="#2d3b52" stroke-width="1.5" />
+    <path d="M-320,-20 L-320,12 L0,152 L320,12 L320,-20 L0,120 Z" fill="#0d131d" />
+    <path d="M0,120 L0,152 L320,12 L320,-20 Z" fill="#101824" />
+    <path d="M-320,-20 L-320,12 L0,152 L0,120 Z" fill="#192334" />
+
+    <!-- Permukaan Atas Granit & Alur Minyak (Oil Grooves) -->
+    <path d="M-300,-18 L0,-148 L300,-18 L0,112 Z" fill="url(#basePlate)" stroke="#334155" stroke-width="1" />
+    <path d="M-280,-16 L0,-136 L280,-16 L0,104 Z" fill="none" stroke="#253246" stroke-width="1.5" stroke-dasharray="8,4" />
+
+    <!-- Penggaris Skala Batas Materialitas (Dual Metric Linear Scale) -->
+    <g transform="translate(-250, 40) rotate(-26.5)">
+      <rect x="0" y="0" width="280" height="10" fill="#1e293b" stroke="#475569" stroke-width="1" />
+      <!-- Tick Marks -->
+      <line x1="30" y1="0" x2="30" y2="6" stroke="#94a3b8" stroke-width="1" />
+      <text x="30" y="-3" fill="#94a3b8" font-size="8" text-anchor="middle">SUM 5.6M</text>
+      <line x1="140" y1="0" x2="140" y2="8" stroke="#f59e0b" stroke-width="1.5" />
+      <text x="140" y="-3" fill="#f59e0b" font-size="8" font-weight="700" text-anchor="middle">TE 112M</text>
+      <line x1="240" y1="0" x2="240" y2="10" stroke="#ef4444" stroke-width="2" />
+      <text x="240" y="-3" fill="#ef4444" font-size="8" font-weight="700" text-anchor="middle">PM 160M</text>
+    </g>
+
+    <!-- Rel Pemandu Silinder Krom (Dual Chrome Linear Rails) -->
+    <!-- Rel Belakang -->
+    <path d="M-240,-75 L240,135" stroke="#475569" stroke-width="10" stroke-linecap="round" />
+    <path d="M-240,-76 L240,134" stroke="#94a3b8" stroke-width="6" stroke-linecap="round" />
+    <path d="M-240,-77 L240,133" stroke="#f8fafc" stroke-width="2" stroke-linecap="round" />
+    <!-- Rel Depan -->
+    <path d="M-200,-35 L280,175" stroke="#475569" stroke-width="10" stroke-linecap="round" />
+    <path d="M-200,-36 L280,174" stroke="#94a3b8" stroke-width="6" stroke-linecap="round" />
+    <path d="M-200,-37 L280,173" stroke="#f8fafc" stroke-width="2" stroke-linecap="round" />
+
+    <!-- === MEKANISME UJI 1: VOUCHING GANTRY (UJI KETERJADIAN) === -->
+    <g transform="translate(-110, -10)">
+      <!-- Tiang Penopang & Kereta Luncur Sintered Bushing -->
+      <rect x="-35" y="-140" width="70" height="110" rx="4" fill="url(#metalSide)" stroke="#64748b" stroke-width="1.5" />
+      <ellipse cx="0" cy="-140" rx="35" ry="14" fill="url(#metalTop)" stroke="#94a3b8" stroke-width="1" />
+      
+      <!-- Lengan Detektor Penjualan Fiktif (Bill-and-Hold Void Sensor Plunger) -->
+      <path d="M0,-120 L0,-10" stroke="#f59e0b" stroke-width="6" stroke-linecap="round" />
+      <!-- Pegas Tekan Baja (Coil Spring) -->
+      <path d="M-10,-95 Q10,-90 0,-85 Q-10,-80 0,-75 Q10,-70 0,-65 Q-10,-60 0,-55" fill="none" stroke="#fde68a" stroke-width="3" />
+      
+      <!-- Detent Sensor Jatuh ke Void Anomali 1 (Rp540M) -->
+      <circle cx="0" cy="-5" r="8" fill="#ef4444" stroke="#fecaca" stroke-width="2" filter="url(#glow)" />
+      
+      <!-- Papan Penunjuk Indikator -->
+      <rect x="-50" y="-185" width="100" height="32" rx="3" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+      <text x="0" y="-172" fill="#ef4444" font-size="8" font-weight="700" text-anchor="middle">VOUCHING: OCCURRENCE</text>
+      <text x="0" y="-160" fill="#fca5a5" font-size="7.5" text-anchor="middle">TRIP: SI-12089 (-Rp540M)</text>
+
+      <!-- Kenop Kuningan Putar (Brass Knurled Calibration Knob) -->
+      <rect x="-14" y="-205" width="28" height="16" rx="2" fill="url(#brassKnurl)" stroke="#78350f" stroke-width="1" />
+      <line x1="-8" y1="-205" x2="-8" y2="-189" stroke="#78350f" stroke-width="1" />
+      <line x1="0" y1="-205" x2="0" y2="-189" stroke="#78350f" stroke-width="1" />
+      <line x1="8" y1="-205" x2="8" y2="-189" stroke="#78350f" stroke-width="1" />
+    </g>
+
+    <!-- === MEKANISME UJI 2: TRACING GANTRY (UJI KELENGKAPAN) === -->
+    <g transform="translate(130, 90)">
+      <!-- Kereta Pemandu Maju Kelengkapan -->
+      <rect x="-35" y="-120" width="70" height="95" rx="4" fill="url(#metalSide)" stroke="#64748b" stroke-width="1.5" />
+      <ellipse cx="0" cy="-120" rx="35" ry="12" fill="url(#metalTop)" stroke="#94a3b8" stroke-width="1" />
+
+      <!-- Sensor Optik Pengiriman Belum Difakturkan (Unbilled Shipment Optical Gate) -->
+      <path d="M-15,-70 L-15,-10 L15,-10 L15,-70" fill="none" stroke="#38bdf8" stroke-width="3" />
+      <line x1="-15" y1="-25" x2="15" y2="-25" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3,2" filter="url(#glow)" />
+
+      <!-- Papan Penunjuk Indikator Tracing -->
+      <rect x="-55" y="-165" width="110" height="32" rx="3" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+      <text x="0" y="-152" fill="#38bdf8" font-size="8" font-weight="700" text-anchor="middle">TRACING: COMPLETENESS</text>
+      <text x="0" y="-140" fill="#bae6fd" font-size="7.5" text-anchor="middle">TRIP: BL-11402/3 (+Rp85M)</text>
+
+      <!-- Kenop Otorisasi -->
+      <rect x="-12" y="-182" width="24" height="14" rx="2" fill="url(#brassKnurl)" stroke="#78350f" stroke-width="1" />
+    </g>
+
+    <!-- === MEKANISME PENDUKUNG ANOMALI 3, 4, & 5 === -->
+    <!-- Roda Gerbang Pisah Batas FOB Destination (Cutoff Escapement Gate) - Tengah Belakang -->
+    <g transform="translate(40, -90)">
+      <circle cx="0" cy="0" r="32" fill="#1e293b" stroke="#f59e0b" stroke-width="2" />
+      <circle cx="0" cy="0" r="6" fill="#fde68a" />
+      <!-- Gigi Escapement -->
+      <path d="M0,-32 L6,-20 L-6,-20 Z M32,0 L20,6 L20,-6 Z M0,32 L-6,20 L6,20 Z M-32,0 L-20,-6 L-20,6 Z" fill="#94a3b8" />
+      <text x="0" y="-38" fill="#f59e0b" font-size="7.5" font-weight="700" text-anchor="middle">CUTOFF GATE: FOB DEST</text>
+      <text x="0" y="48" fill="#cbd5e1" font-size="7" text-anchor="middle">BL-12988 (Jan 5 Arr. Rp160M)</text>
+    </g>
+
+    <!-- Neraca Torsi Lapping Kasir (Lapping Deflection Balance Arm) - Kanan Depan -->
+    <g transform="translate(240, 40)">
+      <rect x="-6" y="-60" width="12" height="60" fill="#334155" stroke="#64748b" />
+      <line x1="-35" y1="-60" x2="35" y2="-60" stroke="#f8fafc" stroke-width="3" />
+      <circle cx="0" cy="-60" r="5" fill="#f59e0b" />
+      <!-- Dial Gauge Indikator Defleksi Lapping -->
+      <circle cx="0" cy="-90" r="22" fill="#0f172a" stroke="#cbd5e1" stroke-width="1.5" />
+      <line x1="0" y1="-90" x2="12" y2="-100" stroke="#ef4444" stroke-width="2" />
+      <text x="0" y="-116" fill="#ef4444" font-size="7.5" font-weight="700" text-anchor="middle">LAPPING DETECTOR</text>
+      <text x="0" y="-72" fill="#fca5a5" font-size="6.5" text-anchor="middle">14-DAY DELAY (Rp75M)</text>
+    </g>
+  </g>
+
+  <!-- Panel Telemetri Domain Real-Time (Bottom-Right Readout) -->
+  <g transform="translate(620, 470)">
+    <rect x="0" y="0" width="300" height="110" rx="4" fill="#090d14" stroke="#253045" stroke-width="1.5" />
+    <text x="14" y="22" fill="#38bdf8" font-size="9.5" font-weight="700">AUDIT TELEMETRY READOUT [KKP-GEP]</text>
+    <line x1="14" y1="28" x2="286" y2="28" stroke="#1e293b" stroke-width="1" />
+    <text x="14" y="44" fill="#94a3b8" font-size="8.5">GROSS MISSTATEMENT : <tspan fill="#ef4444" font-weight="700">Rp 785.000.000 (MAT)</tspan></text>
+    <text x="14" y="58" fill="#94a3b8" font-size="8.5">PLANNING MATERIALITY : Rp 160.000.000</text>
+    <text x="14" y="72" fill="#94a3b8" font-size="8.5">TOTAL MANDATORY AJE : <tspan fill="#f59e0b" font-weight="700">Rp 964.400.000 (BAL)</tspan></text>
+    <text x="14" y="86" fill="#94a3b8" font-size="8.5">CONTROL RISK STATUS  : <tspan fill="#ef4444" font-weight="700">MAXIMUM (SER 20%)</tspan></text>
+    <text x="14" y="100" fill="#94a3b8" font-size="8.5">AUDIT OPINION REC   : <tspan fill="#10b981" font-weight="700">UNMODIFIED (IF ADJ)</tspan></text>
+  </g>
+
+  <!-- Hint Interaksi Pengoperasian (Bottom-Left Hint) -->
+  <g transform="translate(42, 540)">
+    <text x="0" y="0" fill="#64748b" font-size="9" font-weight="700">OPERATIONAL HINT:</text>
+    <text x="0" y="14" fill="#94a3b8" font-size="8.5">VOUCH BACKWARD TO DETECT OVERSTATEMENTS (OCCURRENCE) | TRACE FORWARD TO DETECT UNDERSTATEMENTS (COMPLETENESS)</text>
+    <text x="0" y="28" fill="#475569" font-size="8">VERIFY CALIBRATION HARD STOPS AT SUM (Rp5.6M), TE (Rp112M), AND PM (Rp160M) BEFORE RELEASING AUDIT OPINION</text>
+  </g>
+</svg>
